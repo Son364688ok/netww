@@ -1,15 +1,15 @@
 [
 {
 "open_admob": "ca-app-pub-2077548239432877/9170448353",
-"inter_admob": "ca-app-pub-2077548239432877/43090016",
-"native_admob": "ca-app-pub-2077548239432877/48490531",
-"banner_admob": "ca-app-pub-2077548239432877/30051372",
-"native_admob22": "ca-app-pub-2077548239432877/48440531",
-"native_admob33": "ca-app-pub-2077548239432877/48441531",
-"rewar_admob": "ca-app-pub-2077548239432877/43090916",
+"inter_admob": "ca-app-pub-2077548239432877/430016",
+"native_admob": "ca-app-pub-2077548239432877/484531",
+"banner_admob": "ca-app-pub-2077548239432877/300372",
+"native_admob22": "ca-app-pub-2077548239432877/480531",
+"native_admob33": "ca-app-pub-2077548239432877/481531",
+"rewar_admob": "ca-app-pub-2077548239432877/430916",
 "idads_iron": "1388b1",
-"on_inter": "on",
-"on_inapp": "on",
+"on_inter": "off",
+"on_inapp": "off",
 "on_close": "off"
 }
 ]
